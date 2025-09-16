@@ -3,7 +3,7 @@
 An extremely easy-to-use method call **debouncer**, **throttler**, **rate limiter** package for Dart/Flutter.
 
 #### Debouncing
-Debouncing is needed when there is a possibility of multiple calls to a method being made within a short duration of each other, and it's desireable that only the last of those calls actually invoke the target method.
+Debouncing is needed when there is a possibility of multiple calls to a method being made within a short duration of each other, and it's desirable that only the last of those calls actually invokes the target method.
 
 So basically each call starts a timer, and if another call happens before the timer executes, the timer is reset and starts waiting for the desired duration again. When the timer finally does time out, the target method is invoked.
 
